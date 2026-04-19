@@ -1,0 +1,29 @@
+# Sayac-87210 — Urun Gereksinimleri Dokumani (PRD)
+
+## 1. Genel Bakis
+Sayac-87210, kullanicilarin sayisal degerleri artirma, azaltma ve sifirlama islemlerini gerceklestirebilecekleri basit ve modern bir web sayaci uygulamasidir. Uygulama tarayicida localStorage ile veri kaliciligi saglar. Turkce arayuz ile yerel kullanicilara dogal ve akici bir deneyim sunar.
+
+## 2. Hedefler
+- **Artirim/Azaltim/Sifirla**: Kullanici sayiyi kolayca artirabilir, azaltabilir ve sifirlayabilir.
+- **Veri Kaliciligi**: localStorage ile sayac degeri korunur.
+- **WCAG 2.1 AA Erisilebilirlik**: Klavye navigasyonu, ekran okuyucu destegi.
+- **Mobil Uyumluluk**: 320px'ten 1920px'e kadar uyumlu.
+- **Minimal Tasarim**: Sade ve temiz gorunum.
+
+## 3. Tech Stack Detayi
+- React 18, Vite, TypeScript, Tailwind CSS, Lucide React.
+- Fonts: Inter (body), Space Grotesk (headings).
+
+## 4. UI/UX Gereksinimleri
+**Design System — Aesthetic: Minimal**
+- Background: #1a1a2e
+- Surface: #16213e
+- Primary: #e94560
+- Secondary: #0f9b6e
+- Text: #ffffff
+- Typography: Space Grotesk (96px for counter, 24px for headings), Inter (18px buttons).
+
+## 5. Ekranlar (Screens)
+1. **Ana Sayac Ekrani**: Merkezi sayac degeri, artir/azalt/sifirla butonlari.
+2. **Mobil Uyumlu Duzen**: 320px-480px mobil gorunum, dikey buton duzeni.
+3. **Bos Durum**: Ilk acilisda 0 degeri gosterimi.
